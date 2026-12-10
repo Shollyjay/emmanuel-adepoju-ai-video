@@ -124,6 +124,7 @@ img{max-width:100%;display:block}
    <div class="cta">
     <a class="btn fill" href="#portfolio">Explore my work</a>
     <a class="btn" href="#contact">Let's create together</a>
+     <button class="btn" type="button" id="playIntro">Watch my introduction</button>
    </div>
    <div class="hstats">
     <div><b>78</b><span>Films delivered</span></div>
@@ -4842,6 +4843,8 @@ var lb=$("#lightbox"),rv=$("#reelVideo");
 function openReel(){lb.classList.add("on");if(!rv.src)rv.src="media/showreel.mp4";var p=rv.play();if(p&&p.catch)p.catch(function(){});}
 function closeReel(){lb.classList.remove("on");try{rv.pause()}catch(e){}}
 $("#openReel").addEventListener("click",openReel);
+var pi=$("#playIntro");
+if(pi)pi.addEventListener("click",function(){lb.classList.add("on");rv.src="media/intro.mp4";rv.poster="posters/intro.jpg";var q=rv.play();if(q&&q.catch)q.catch(function(){});});
 var vt=$("#playVt");
 if(vt)vt.addEventListener("click",function(){lb.classList.add("on");rv.src="media/client-testimonial.mp4";rv.poster="posters/client-testimonial.jpg";var p=rv.play();if(p&&p.catch)p.catch(function(){});});
 $("#openReel").addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();openReel()}});
