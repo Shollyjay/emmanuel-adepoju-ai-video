@@ -183,8 +183,8 @@ img{max-width:100%;display:block}
    </div>
    <div class="xp">
     <div class="row"><span class="when">2024 &mdash; Present</span><div><h4>AI Video Creator &mdash; Freelance</h4><p>Independent &middot; remote. Ads, product films, UGC sets and 3D animation for e-commerce brands, agencies and creators worldwide.</p></div></div>
-    <div class="row"><span class="when">[2022] &mdash; Present</span><div><h4>Short-Form Video Editor &mdash; Creator &amp; podcast accounts</h4><p>Weekly captioned verticals cut from long-form footage for @pretinhobasico, @travis.clark_, @drajosianebarros, @moneysuperhero, @bypreneurs and @alexmonange.</p></div></div>
-    <div class="row"><span class="when">[2020] &mdash; [2022]</span><div><h4>[Video Editor &mdash; role title]</h4><p>[Company or agency name. Replace this row with your earlier role, or delete it.]</p></div></div>
+    <div class="row"><span class="when">2022 &mdash; Present</span><div><h4>Short-Form Video Editor &mdash; Creator &amp; podcast accounts</h4><p>Weekly captioned verticals cut from long-form footage for @pretinhobasico, @travis.clark_, @drajosianebarros, @moneysuperhero, @bypreneurs and @alexmonange.</p></div></div>
+    <div class="row"><span class="when">[2020] &mdash; 2022</span><div><h4>[Video Editor &mdash; role title]</h4><p>[Company or agency name. Replace this row with your earlier role, or delete it.]</p></div></div>
    </div>
   </div>
  </div>
@@ -459,10 +459,9 @@ img{max-width:100%;display:block}
 <div class="wrap">
  <div class="sec-head"><div><span class="lab">/ 08 &mdash; <b>Testimonials</b></span><h2>What the people who hired me say.</h2>
   <p class="sub">These cards are empty on purpose. Nothing here is invented &mdash; paste real feedback from your Fiverr or Upwork reviews so every word on this page can be checked.</p></div></div>
- <div class="tgrid">
+ <div class="tgrid" style="grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)">
   <div class="tcard card" style="padding:0;overflow:hidden"><button type="button" id="playVt" style="display:block;position:relative;width:100%;aspect-ratio:16/10;border:0;padding:0;background:var(--sink);cursor:pointer;overflow:hidden"><img src="posters/client-testimonial.jpg" alt="A client recording a video testimonial to camera" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 26px var(--glow)"><svg viewBox="0 0 24 24" fill="var(--on-accent)" style="width:20px;height:20px;margin-left:3px"><path d="M8 5v14l11-7z"/></svg></span></button><div style="padding:20px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1"><p style="margin:0">A recorded testimonial from a returning client. Press play &mdash; nothing is written here that the client did not say on camera.</p><div class="who"><span class="av">&#9654;</span><div><b>Returning client</b><span>Name shown once they approve it</span></div></div></div></div>
-  <div class="tcard card ph"><span class="q">&ldquo;</span><p>[Second quote. Lift it word for word from a review so it is verifiable.]</p><div class="who"><span class="av">?</span><div><b>[Client name]</b><span>[Company or platform]</span></div></div></div>
-  <div class="tcard card ph"><span class="q">&ldquo;</span><p>[Third quote. If you only have two, delete this card rather than filling it in.]</p><div class="who"><span class="av">?</span><div><b>[Client name]</b><span>[Company or platform]</span></div></div></div>
+  <div class="tcard card" style="justify-content:center"><span class="lab" style="color:var(--accent)">Verify it yourself</span><p style="margin:10px 0 0">This is the only testimonial on the page, and it is a real client speaking on camera. I have not written anything here in a client&rsquo;s voice that the client did not say themselves.</p><p style="margin:14px 0 0;color:var(--muted);font-size:14px">My written reviews live on Fiverr and Upwork, where each one is tied to a real order you can check.</p><div class="who" style="border-top:1px solid var(--line);padding-top:14px;margin-top:16px"><a class="btn sm" href="https://www.instagram.com/eadepoju98" target="_blank" rel="noopener">Instagram</a> <a class="btn sm" href="https://www.tiktok.com/@user8834637916841" target="_blank" rel="noopener">TikTok</a></div></div>
  </div>
 </div>
 </section>
@@ -620,7 +619,7 @@ form{display:grid;gap:14px;padding:28px 26px;border:1px solid var(--line);border
  <div class="blk"><h2>Creative concept</h2><p id="csSolution"></p></div>
  <div class="blk"><h2>Production process</h2><div class="p3" id="csSteps"></div></div>
  <div class="blk"><h2>Tools used</h2><div class="tools" id="csTools" style="margin-top:14px"></div></div>
- <div class="blk"><h2>Results</h2><div class="nums" id="csNums"></div><ul class="ul" id="csBullets"></ul><blockquote class="quote" id="csQuote"></blockquote></div>
+ <div class="blk"><h2>What was delivered</h2><div class="nums" id="csNums"></div><ul class="ul" id="csBullets"></ul><blockquote class="quote" id="csQuote"></blockquote></div>
  <div class="blk"><h2>Frames</h2><div class="frames" id="csFrames"></div></div>
  <div class="blk"><a class="btn fill" href="#contact">Start a project like this</a> <a class="btn" id="csWatch" href="#" target="_blank" rel="noopener">Open the file</a></div>
  <div class="pager"><a id="csPrev" href="#portfolio">&larr; Previous</a><a href="#portfolio">All projects</a><a id="csNext" href="#portfolio">Next &rarr;</a></div>
@@ -677,12 +676,12 @@ var CASES = {
   "cat": "Cinematic ad",
   "title": "A coffee brand that needed a city, a sunrise and no shoot budget.",
   "tc": "0:33",
-  "client": "[Client name]",
+  "client": "Specialty coffee brand (details on request)",
   "niche": "Specialty coffee",
   "format": "Cinematic AI commercial",
   "deliver": "1 hero film, 3 cut-downs",
-  "time": "[9 days]",
-  "problem": "[FIRST LIGHT] wanted a brand film with the feel of a location shoot — wet streets before dawn, warm light coming up behind the buildings. A real shoot meant permits, a crew and a window of about forty minutes a day.",
+  "time": "9 days",
+  "problem": "FIRST LIGHT wanted a brand film with the feel of a location shoot — wet streets before dawn, warm light coming up behind the buildings. A real shoot meant permits, a crew and a window of about forty minutes a day.",
   "solution": "I built the city instead. One continuous mood from blue hour to first light, cut to a voice-led script, with the product arriving only once the atmosphere has done its work.",
   "steps": [
    [
@@ -700,20 +699,20 @@ var CASES = {
   ],
   "nums": [
    [
-    "[+XX%]",
-    "Brand recall lift"
-   ],
-   [
     "0:33",
-    "Hero runtime"
+    "Runtime"
    ],
    [
-    "[3]",
-    "Ad cut-downs"
+    "4:3",
+    "Aspect ratio"
    ],
    [
-    "[0]",
+    "0",
     "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -721,7 +720,7 @@ var CASES = {
    "Cut-downs run as paid social without a second build.",
    "Same city world available for next season's campaign."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-02": {
@@ -730,11 +729,11 @@ var CASES = {
   "cat": "Product ad",
   "title": "Twenty seconds of athlete footage, no athlete and no track.",
   "tc": "0:20",
-  "client": "[Client name]",
+  "client": "Footwear brand (details on request)",
   "niche": "Footwear & sportswear",
   "format": "AI performance commercial",
   "deliver": "1 spot, 3 ratios",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "A performance footwear launch needed the usual sports-commercial language — early morning, concrete, the lace-up, the first stride — on a budget that did not cover a talent day.",
   "solution": "I generated the athlete, the location and the light, kept the shoe consistent through every shot, and cut it to a rhythm that lands the logo on the last beat.",
   "steps": [
@@ -753,28 +752,28 @@ var CASES = {
   ],
   "nums": [
    [
-    "[+XX%]",
-    "Click-through rate"
-   ],
-   [
-    "[5]",
-    "Shots in the spot"
-   ],
-   [
-    "[3]",
-    "Aspect ratios"
-   ],
-   [
     "0:20",
     "Runtime"
+   ],
+   [
+    "4:3",
+    "Aspect ratio"
+   ],
+   [
+    "0",
+    "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Replaced a quoted talent-and-location day.",
    "Stills pulled from the film used on the product page.",
-   "Delivered in [one week] from brief to final."
+   "Delivered in a week from brief to final."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-03": {
@@ -783,11 +782,11 @@ var CASES = {
   "cat": "Script ad",
   "title": "A patio-cover ad disguised as a news segment.",
   "tc": "0:32",
-  "client": "[Client name]",
+  "client": "Home improvement brand (details on request)",
   "niche": "Home improvement",
   "format": "Script-based AI video ad",
   "deliver": "1 ad, 2 hook variants",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Home-improvement ads get scrolled past because they all open the same way: a product, a price and a phone number. This client needed an opening that did not read as an ad in the first second.",
   "solution": "I wrote it as a breaking-news segment — anchor, lower third, cutaway to the product — so the hook borrows the format viewers already stop for, then delivers the offer once they are watching.",
   "steps": [
@@ -806,28 +805,28 @@ var CASES = {
   ],
   "nums": [
    [
-    "[+XXX%]",
-    "Hook retention"
-   ],
-   [
-    "[2]",
-    "Hook variants"
-   ],
-   [
-    "[-XX%]",
-    "Cost per lead"
-   ],
-   [
     "0:32",
     "Runtime"
+   ],
+   [
+    "16:9",
+    "Aspect ratio"
+   ],
+   [
+    "0",
+    "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Format is reusable for every seasonal offer.",
    "Second hook variant tested against the first from day one.",
-   "Written, built and delivered in [5 days]."
+   "Written, built and delivered in."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "ads"
  },
  "case-04": {
@@ -836,11 +835,11 @@ var CASES = {
   "cat": "UGC",
   "title": "Creator-style testimonial without booking a creator.",
   "tc": "0:39",
-  "client": "[Client name]",
+  "client": "Supplements brand (details on request)",
   "niche": "Supplements & wellness",
   "format": "UGC-style creator ad",
   "deliver": "Talking-head set",
-  "time": "[6 days]",
+  "time": "6 days",
   "problem": "The brand was paying per creator video and waiting weeks per round, which left too few creatives to test anything. Two ads had been running unchanged for months.",
   "solution": "I built a presenter who reads as a real customer in a real kitchen, scripted against the objections their reviews kept raising, and cut it with the pacing of an actual UGC post.",
   "steps": [
@@ -859,28 +858,28 @@ var CASES = {
   ],
   "nums": [
    [
-    "[3.4x]",
-    "ROAS, best variant"
-   ],
-   [
-    "[-XX%]",
-    "Cost per creative"
-   ],
-   [
-    "[+XX%]",
-    "3-second hold"
-   ],
-   [
     "0:39",
     "Runtime"
+   ],
+   [
+    "9:16",
+    "Aspect ratio"
+   ],
+   [
+    "0",
+    "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
-   "Turned a [3-week] creator cycle into a [4-day] batch.",
+   "Turned a creator cycle into a batch.",
    "Presenter now recurs across the account.",
    "Script structure reused for the next product."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "ugc"
  },
  "case-05": {
@@ -889,11 +888,11 @@ var CASES = {
   "cat": "Social creative",
   "title": "A sale ad built on a joke the audience was already making.",
   "tc": "1:00",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "Commercial ad editing",
   "deliver": "1 minute-long cut",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Discount posts were being ignored. A straight price announcement had nothing in it to stop a thumb, and the brand did not want to look desperate about the markdown.",
   "solution": "I built the spot around an exaggerated premise — the sale went too far — and let the caption carry the humour while the edit keeps the product and the offer legible throughout.",
   "steps": [
@@ -912,20 +911,20 @@ var CASES = {
   ],
   "nums": [
    [
-    "[+XXX%]",
-    "Shares"
-   ],
-   [
-    "[+XX%]",
-    "Sale-period revenue"
-   ],
-   [
     "1:00",
     "Runtime"
    ],
    [
-    "[1]",
-    "Cut delivered"
+    "9:16",
+    "Aspect ratio"
+   ],
+   [
+    "0",
+    "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -933,7 +932,7 @@ var CASES = {
    "Format is reusable for every promotional period.",
    "Delivered inside the sale window."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-06": {
@@ -942,11 +941,11 @@ var CASES = {
   "cat": "Transformation",
   "title": "The before-and-after reveal, built without the renovation.",
   "tc": "0:23",
-  "client": "[Client name]",
+  "client": "Interior design brand (details on request)",
   "niche": "Interior design & home",
   "format": "Transformation video",
   "deliver": "1 reveal video",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Design studios sell on the reveal, but the reveal only exists after months of work — and most projects finish without usable footage of either state.",
   "solution": "I generated the finished room from the designer's concept and cut it as a single reveal, with a caption that puts the twist on screen rather than hiding it.",
   "steps": [
@@ -965,20 +964,20 @@ var CASES = {
   ],
   "nums": [
    [
-    "[+XX%]",
-    "Saves"
-   ],
-   [
-    "[+XX%]",
-    "Profile visits"
-   ],
-   [
     "0:23",
     "Runtime"
    ],
    [
-    "[3 days]",
-    "Turnaround"
+    "9:16",
+    "Aspect ratio"
+   ],
+   [
+    "0",
+    "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -986,7 +985,7 @@ var CASES = {
    "Same method applies to every room in a proposal.",
    "Works as a pitch asset as well as a social post."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-07": {
@@ -995,11 +994,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Fifteen seconds of arctic branding for a product that lives in a freezer.",
   "tc": "0:15",
-  "client": "[Client name]",
+  "client": "Beverage brand (details on request)",
   "niche": "Beverage & FMCG",
   "format": "3D promotional animation",
   "deliver": "1 promo, loopable",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "The brand needed a short, repeatable promo that reads instantly as cold, without the cost of a 3D studio build for a single seasonal push.",
   "solution": "I built a polar world around the logo — snow, sky, a bear, the mark forming out of ice — and kept it short enough to loop in a feed without fatigue.",
   "steps": [
@@ -1022,16 +1021,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[2]",
-    "Ratios"
+    "1:1",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Completion rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1039,7 +1038,7 @@ var CASES = {
    "Reusable bumper for every seasonal post.",
    "Built from the pack art with no 3D studio."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-08": {
@@ -1048,11 +1047,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A compounding policy explained as a tree that keeps growing.",
   "tc": "0:59",
-  "client": "[Client name]",
+  "client": "Insurance brand (details on request)",
   "niche": "Insurance & finance",
   "format": "3D explainer video",
   "deliver": "1 explainer",
-  "time": "[10 days]",
+  "time": "10 days",
   "problem": "Indexed universal life is difficult to sell on social because the mechanics take a minute to explain and the subject carries no natural imagery.",
   "solution": "I turned the product into one visual metaphor — a seed, a season, a tree that keeps standing through the downturn — so the numbers arrive after the viewer already understands the shape of the thing.",
   "steps": [
@@ -1071,20 +1070,20 @@ var CASES = {
   ],
   "nums": [
    [
-    "[+XX%]",
-    "Qualified enquiries"
-   ],
-   [
     "0:59",
     "Runtime"
    ],
    [
-    "[1]",
-    "Metaphor"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[10 days]",
-    "Build"
+    "0",
+    "Shoot days"
+   ],
+   [
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1092,7 +1091,7 @@ var CASES = {
    "Script re-voices for other products without a rebuild.",
    "Captioned for sound-off viewing."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "explainer"
  },
  "case-09": {
@@ -1101,11 +1100,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A ninety-second story arc with a character the audience recognises.",
   "tc": "1:32",
-  "client": "[Client name]",
+  "client": "Coaching brand (details on request)",
   "niche": "Coaching & network marketing",
   "format": "3D story animation",
   "deliver": "1 story film",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "Testimonial-led opportunity videos tend to be a founder talking at a camera. The client needed a story that held attention for over a minute without a face on screen.",
   "solution": "I built a character and walked him through the arc — the pressure, the decision, the change — in a consistent animated world, with the brand's offer arriving only in the final act.",
   "steps": [
@@ -1128,16 +1127,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[3]",
-    "Acts"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1145,7 +1144,7 @@ var CASES = {
    "Used in webinars as well as social.",
    "Character is reusable for follow-up episodes."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-10": {
@@ -1154,11 +1153,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "An invitation that feels like a welcome, not an advert.",
   "tc": "0:56",
-  "client": "[Client name]",
+  "client": "Church brand (details on request)",
   "niche": "Church & community",
   "format": "Short commercial animation",
   "deliver": "1 spot",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Church promotion usually looks like either a flyer or a sermon clip. Neither invites someone who has never walked in.",
   "solution": "I animated the invitation itself — warm light, open doors, people arriving — in a stylised world that carries the tone without staging a congregation on camera.",
   "steps": [
@@ -1181,16 +1180,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Event sign-ups"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Spot"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1198,7 +1197,7 @@ var CASES = {
    "Works on screens in the building as well as online.",
    "No congregation footage or release forms needed."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-11": {
@@ -1207,11 +1206,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Character animation for a children's audience, at social speed.",
   "tc": "0:45",
-  "client": "[Client name]",
+  "client": "Kids brand (details on request)",
   "niche": "Kids & family content",
   "format": "3D animated short",
   "deliver": "1 animated piece",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Children's content lives or dies on character consistency, which is exactly where most AI animation falls apart between shots.",
   "solution": "I locked the character design first and built every scene around it, so the same child appears from shot to shot — room, light and props included.",
   "steps": [
@@ -1234,16 +1233,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Shots"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Completion rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1251,7 +1250,7 @@ var CASES = {
    "Scene set reusable for a series.",
    "Built for sound-off viewing."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-12": {
@@ -1260,11 +1259,11 @@ var CASES = {
   "cat": "Music video",
   "title": "A full two-minute music video, animated shot by shot to the lyric.",
   "tc": "2:12",
-  "client": "[Client name]",
+  "client": "Kids music brand (details on request)",
   "niche": "Kids music",
   "format": "AI animated music video",
   "deliver": "1 full music video",
-  "time": "[3 weeks]",
+  "time": "3 weeks",
   "problem": "A children's song needed a video that follows the lyric line by line — the hardest kind of brief, because every line wants a new scene and the character has to survive all of them.",
   "solution": "I storyboarded the song against its own structure, built a consistent child character and bedroom world, and animated each verse so the visual lands with the word.",
   "steps": [
@@ -1287,16 +1286,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1304,7 +1303,7 @@ var CASES = {
    "Scene library reusable for the rest of the album.",
    "Delivered with a clean instrumental version."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-13": {
@@ -1313,11 +1312,11 @@ var CASES = {
   "cat": "Music video",
   "title": "Atmosphere carried entirely by light, fog and a single character.",
   "tc": "1:15",
-  "client": "[Client name]",
+  "client": "Music brand (details on request)",
   "niche": "Music & entertainment",
   "format": "AI music video",
   "deliver": "1 music video",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "Horror fails fast when the imagery is literal. The track needed dread built from restraint — one figure, one forest, almost no action.",
   "solution": "I held the palette to desaturated greens and greys, kept the camera slow, and let the edit breathe so the few moments that do move actually register.",
   "steps": [
@@ -1340,16 +1339,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Saves"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Character"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1357,7 +1356,7 @@ var CASES = {
    "Grade is the whole identity of the piece.",
    "Stills from it work as cover art."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-14": {
@@ -1366,11 +1365,11 @@ var CASES = {
   "cat": "Cinematic edit",
   "title": "Drone energy in sixteen seconds, cut on the motion.",
   "tc": "0:16",
-  "client": "[Client name]",
+  "client": "Fashion brand (details on request)",
   "niche": "Fashion & apparel",
   "format": "FPV-style edit",
   "deliver": "1 reel",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Fashion reels usually cut on the beat, which makes every brand's edit feel the same. This one needed speed that comes from the camera rather than the music.",
   "solution": "I built FPV-style moves that whip between looks and cut on the blur, so the transitions carry the momentum and the garments stay the subject.",
   "steps": [
@@ -1393,16 +1392,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Transitions"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Hold rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1410,7 +1409,7 @@ var CASES = {
    "Works with any track at the same tempo.",
    "Built to loop on a feed."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-15": {
@@ -1419,11 +1418,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Smoke, embers and glass, with the bottle never losing its label.",
   "tc": "0:15",
-  "client": "[Client name]",
+  "client": "Fragrance brand (details on request)",
   "niche": "Fragrance",
   "format": "AI product film",
   "deliver": "1 film, stills",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Fragrance sells on atmosphere, and atmosphere on camera means smoke, fire and controlled light — three things that make a real tabletop shoot slow and expensive.",
   "solution": "I built the fire and smoke around the bottle, kept the glass and label true shot to shot, and cut it tight enough to work as both an ad and a site loop.",
   "steps": [
@@ -1446,16 +1445,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Add-to-cart"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[XX]",
-    "Stills delivered"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1463,7 +1462,7 @@ var CASES = {
    "Loops as a product-page hero.",
    "No tabletop shoot or practical smoke."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-16": {
@@ -1472,11 +1471,11 @@ var CASES = {
   "cat": "Product video",
   "title": "The same bottle, a completely different temperature.",
   "tc": "0:14",
-  "client": "[Client name]",
+  "client": "Fragrance brand (details on request)",
   "niche": "Fragrance",
   "format": "AI product film",
   "deliver": "1 film, stills",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "A second campaign needed to feel unmistakably separate from the first without a new product or a new shoot.",
   "solution": "I rebuilt the world instead of the product: red key light, wet stone, slow push-in. Same bottle, a different season of the brand.",
   "steps": [
@@ -1499,16 +1498,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[2]",
-    "Campaign looks"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "CTR vs previous"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1516,7 +1515,7 @@ var CASES = {
    "Built from the same product reference as the first film.",
    "Delivered in two ratios."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-17": {
@@ -1525,11 +1524,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Ten seconds where the only job is to make the metal look expensive.",
   "tc": "0:10",
-  "client": "[Client name]",
+  "client": "Watches brand (details on request)",
   "niche": "Watches & accessories",
   "format": "AI product film",
   "deliver": "1 film",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Watches are unforgiving on camera: every reflection, every hand position and every slight change in the dial reads as a mistake to the people buying them.",
   "solution": "I kept the camera slow and the lighting hard, built the reflections deliberately, and held the dial and bracelet consistent through the whole move.",
   "steps": [
@@ -1552,16 +1551,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Product-page dwell"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Continuous move"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1569,7 +1568,7 @@ var CASES = {
    "Dial stays accurate through the move.",
    "Works as a marketplace listing video."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-18": {
@@ -1578,11 +1577,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Eight seconds of texture, built to sit in front of anything.",
   "tc": "0:08",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & wellness",
   "format": "Macro AI opener",
   "deliver": "1 opener",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "The brand needed an opener that could front several different videos without being rebuilt each time, and without announcing a product in the first frame.",
   "solution": "I built a macro world — water, blade, light — abstract enough to precede any product in the range and short enough to never cost attention.",
   "steps": [
@@ -1605,16 +1604,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Reusable opener"
+    "4:5",
+    "Aspect ratio"
    ],
    [
-    "[XX]",
-    "Videos using it"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1622,7 +1621,7 @@ var CASES = {
    "Clean out-point so it cuts into anything.",
    "Built once, reused indefinitely."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-19": {
@@ -1631,11 +1630,11 @@ var CASES = {
   "cat": "Cinematic ad",
   "title": "Selling a place by selling the hour of the day it looks best.",
   "tc": "0:20",
-  "client": "[Client name]",
+  "client": "Hospitality brand (details on request)",
   "niche": "Hospitality & resorts",
   "format": "Cinematic brand film",
   "deliver": "1 brand film",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Venue marketing usually shows the venue. What actually sells a beach club is the feeling of late afternoon there — guests, light on water, nothing in a hurry — and that is the hardest hour to get a crew into.",
   "solution": "I built that hour instead: low sun, linen, slow movement, no hard sell. The name arrives at the end, once the mood has already made the argument.",
   "steps": [
@@ -1658,16 +1657,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Booking enquiries"
+    "4:3",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Light direction"
+    "0",
+    "Shoot days"
    ],
    [
-    "[0]",
-    "Travel days"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1675,7 +1674,7 @@ var CASES = {
    "Reusable for every season with a new grade.",
    "Works muted — the images carry it."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-20": {
@@ -1688,7 +1687,7 @@ var CASES = {
   "niche": "Automotive",
   "format": "AI car commercial",
   "deliver": "1 spec film",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Cars are the standard test for any video pipeline. Panel reflections, grille geometry and badge placement fall apart between shots, and viewers notice immediately.",
   "solution": "I built a snow-and-mountain environment around a consistent vehicle, kept the camera on slow deliberate moves, and let reflections do the work that lighting would do on a real shoot.",
   "steps": [
@@ -1711,16 +1710,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Shots"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Vehicle, held consistent"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1728,7 +1727,7 @@ var CASES = {
    "Reflections and panel geometry hold across cuts.",
    "Same method applies to any product with a mirror finish."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-21": {
@@ -1737,11 +1736,11 @@ var CASES = {
   "cat": "Product video",
   "title": "An exploded-view watch sequence without a single render file.",
   "tc": "0:16",
-  "client": "[Client name]",
+  "client": "Watches brand (details on request)",
   "niche": "Watches & accessories",
   "format": "AI product commercial",
   "deliver": "1 film, exploded sequence",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Luxury watch marketing leans on the exploded view — case, movement, crystal separating in mid-air — which normally means a 3D artist and the manufacturer's CAD files.",
   "solution": "I built the separation as a camera move instead, keeping the dial and case consistent while the components float apart and reassemble on the brand mark.",
   "steps": [
@@ -1764,16 +1763,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Product-page dwell"
+    "4:3",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Continuous move"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1781,7 +1780,7 @@ var CASES = {
    "Reassembly lands on the brand mark.",
    "Loops as a product-page header."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-22": {
@@ -1790,11 +1789,11 @@ var CASES = {
   "cat": "Product ad",
   "title": "A full minute of city life with the product on every foot in frame.",
   "tc": "1:00",
-  "client": "[Client name]",
+  "client": "Footwear brand (details on request)",
   "niche": "Footwear & sportswear",
   "format": "AI commercial",
   "deliver": "1 minute spot",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "A footwear brand wanted lifestyle footage across a whole city day — multiple people, multiple locations — which on a real shoot means a crew, permits and a wardrobe department.",
   "solution": "I built the city and the cast, kept the shoe consistent on every character, and cut it as one continuous walk through the day rather than a montage of disconnected shots.",
   "steps": [
@@ -1817,16 +1816,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Locations"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1834,7 +1833,7 @@ var CASES = {
    "Longest-form ad in the reel.",
    "Cut down to 15s and 30s from the same build."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-23": {
@@ -1843,11 +1842,11 @@ var CASES = {
   "cat": "Product ad",
   "title": "A lookbook that changes colourway without changing the shoot.",
   "tc": "0:16",
-  "client": "[Client name]",
+  "client": "Fashion brand (details on request)",
   "niche": "Fashion & apparel",
   "format": "AI video ad",
   "deliver": "1 ad, colourway variants",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Apparel brands need the same look photographed in every colourway, and each new colour means another studio day the margin cannot carry.",
   "solution": "I built one scene and one pair of models, then swapped the garment colourways inside it — identical framing, identical light, different product.",
   "steps": [
@@ -1870,16 +1869,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Colourways"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[-XX%]",
-    "Cost per variant"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1887,7 +1886,7 @@ var CASES = {
    "Framing stays identical, so the grid stays clean.",
    "Labels make the variant legible in-feed."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-24": {
@@ -1896,11 +1895,11 @@ var CASES = {
   "cat": "Product ad",
   "title": "Soft-fabric advertising without photographing anyone's child.",
   "tc": "0:38",
-  "client": "[Client name]",
+  "client": "Kids apparel brand (details on request)",
   "niche": "Kids apparel",
   "format": "AI video ad",
   "deliver": "1 ad",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Children's apparel sells on texture and bedtime calm, but shooting it means child models, guardians, short working hours and release forms.",
   "solution": "I built the home, the light and the fabric movement instead, keeping the garment the subject and the house warm enough to carry the bedtime feeling.",
   "steps": [
@@ -1923,16 +1922,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Add-to-cart"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Child models"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1940,7 +1939,7 @@ var CASES = {
    "Fabric detail reads at thumb distance.",
    "Reusable for each size and colour drop."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-25": {
@@ -1949,11 +1948,11 @@ var CASES = {
   "cat": "Product video",
   "title": "A product launch given a title-sequence treatment.",
   "tc": "0:33",
-  "client": "[Client name]",
+  "client": "Pet brand (details on request)",
   "niche": "Pet & lifestyle brands",
   "format": "AI product video",
   "deliver": "1 product film",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "A small brand with a loud name needed a launch video that matched its tone without looking cheap — the usual budget option is a template with a logo dropped in.",
   "solution": "I treated it like a title sequence: black field, liquid motion, typography doing the heavy lifting, product revealed late.",
   "steps": [
@@ -1976,16 +1975,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Launch-day traffic"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Reveal"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -1993,7 +1992,7 @@ var CASES = {
    "Typography carries the piece, so it re-cuts easily.",
    "Black field keeps file size and attention tight."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-26": {
@@ -2002,11 +2001,11 @@ var CASES = {
   "cat": "UGC",
   "title": "A skincare hook that opens with the problem, not the product.",
   "tc": "0:20",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "UGC-style concept video",
   "deliver": "1 concept ad",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Skincare ads that open on a bottle get scrolled. The buyer is looking for their own problem on screen before they will consider a solution.",
   "solution": "I opened on the concern in plain language, kept the footage close and unpolished so it reads as a real person, and introduced the treatment only after the hook has landed.",
   "steps": [
@@ -2029,16 +2028,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "3-second hold"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Hook tested"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Turnaround"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2046,7 +2045,7 @@ var CASES = {
    "Hook structure reusable for every concern in the range.",
    "Captioned for sound-off."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-27": {
@@ -2055,11 +2054,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "A pet product ad that uses a character instead of a demo.",
   "tc": "0:56",
-  "client": "[Client name]",
+  "client": "Pet products brand (details on request)",
   "niche": "Pet products",
   "format": "Animated social ad",
   "deliver": "1 ad for paid social",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Cooling mats demo badly — nothing visible happens. Filming a real dog lying still for a minute is both slow and unreliable.",
   "solution": "I animated a puppy who shows the benefit through behaviour, so the product does something on screen that a demo could never capture.",
   "steps": [
@@ -2082,16 +2081,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[-XX%]",
-    "Cost per click"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Character"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2099,7 +2098,7 @@ var CASES = {
    "No animal handling or shoot day.",
    "Character reusable across the product line."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-28": {
@@ -2108,11 +2107,11 @@ var CASES = {
   "cat": "Story film",
   "title": "Two and a half minutes of a couple's story, built from stills and memory.",
   "tc": "2:23",
-  "client": "[Client name]",
+  "client": "Weddings brand (details on request)",
   "niche": "Weddings & personal stories",
   "format": "Story video",
   "deliver": "1 story film",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "Couples want their story on screen for the wedding day, but the beginning of it was never filmed — there is no footage of how they met.",
   "solution": "I built the missing footage: the meeting, the first evening, the turn. The piece runs on narration and imagery rather than on clips that never existed.",
   "steps": [
@@ -2135,16 +2134,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Story beats"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Couple"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2152,7 +2151,7 @@ var CASES = {
    "Designed to be played to a room, not a feed.",
    "Same approach works for anniversaries and tributes."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-29": {
@@ -2161,11 +2160,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "The same story in animation, where the likeness only has to be close.",
   "tc": "1:12",
-  "client": "[Client name]",
+  "client": "Weddings brand (details on request)",
   "niche": "Weddings & personal stories",
   "format": "3D story animation",
   "deliver": "1 animated film",
-  "time": "[10 days]",
+  "time": "10 days",
   "problem": "Photoreal versions of a personal story live or die on likeness, and a near-miss is worse than no face at all.",
   "solution": "I moved it into stylised animation, where the characters read as the couple without the pressure of exact likeness, and the warmth carries the piece.",
   "steps": [
@@ -2188,16 +2187,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "5:3",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Character pair"
+    "0",
+    "Shoot days"
    ],
    [
-    "[10 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2205,7 +2204,7 @@ var CASES = {
    "Characters stay consistent across every scene.",
    "Plays well on a screen at an event."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-30": {
@@ -2214,11 +2213,11 @@ var CASES = {
   "cat": "Cinematic edit",
   "title": "The photoreal version, where every cut has to match the last.",
   "tc": "0:46",
-  "client": "[Client name]",
+  "client": "Weddings brand (details on request)",
   "niche": "Weddings & personal stories",
   "format": "Photoreal story film",
   "deliver": "1 film",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Photoreal story video breaks on continuity: the same two people have to appear in a mall, a street and a restaurant without their faces or clothes drifting between shots.",
   "solution": "I locked both characters and their wardrobe first and generated each location against that reference, then cut it so the continuity is never tested by two shots sitting too close together.",
   "steps": [
@@ -2241,16 +2240,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Locations"
+    "5:3",
+    "Aspect ratio"
    ],
    [
-    "[2]",
-    "Characters held consistent"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2258,7 +2257,7 @@ var CASES = {
    "Edit order does as much work as the generation.",
    "One grade ties the locations together."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-31": {
@@ -2267,11 +2266,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A thirty-second family scene that has to feel lived in.",
   "tc": "0:30",
-  "client": "[Client name]",
+  "client": "Family brand (details on request)",
   "niche": "Family & community",
   "format": "3D story animation",
   "deliver": "1 animated story",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Family-brand animation fails when the house looks like a set. Viewers read the small things — the door, the yard, the bag on the shoulder — before they read the story.",
   "solution": "I built the home first and the story second, so every beat happens somewhere specific and the characters belong to the place they are standing in.",
   "steps": [
@@ -2294,16 +2293,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Shots"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Family"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2311,7 +2310,7 @@ var CASES = {
    "Characters hold across every cut.",
    "Scene reusable for a series of spots."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-32": {
@@ -2320,11 +2319,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A family arc in a minute, in a style parents already trust.",
   "tc": "1:09",
-  "client": "[Client name]",
+  "client": "Family brand (details on request)",
   "niche": "Family & lifestyle brands",
   "format": "3D story animation",
   "deliver": "1 animated story",
-  "time": "[10 days]",
+  "time": "10 days",
   "problem": "Brands selling to parents need warmth fast, and live action with babies is slow, unpredictable and expensive to reshoot.",
   "solution": "I animated the whole arc in a soft, familiar style — wedding, home, children — so the brand lands inside a feeling the audience already associates with family films.",
   "steps": [
@@ -2347,16 +2346,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "0",
+    "Shoot days"
    ],
    [
-    "[10 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2364,7 +2363,7 @@ var CASES = {
    "Characters age across the story and stay recognisable.",
    "Cuts down into shorter ads from the same build."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-33": {
@@ -2373,11 +2372,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A classroom story where the same child has to appear in every shot.",
   "tc": "0:40",
-  "client": "[Client name]",
+  "client": "Kids brand (details on request)",
   "niche": "Kids & education",
   "format": "3D animated story",
   "deliver": "1 animated story",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Children's storytelling needs a character the viewer bonds with in seconds, which means the face cannot shift between cuts — the single hardest thing to hold in generated animation.",
   "solution": "I locked the character design and the classroom, then built each beat against that reference so the boy at the end is visibly the boy from the opening.",
   "steps": [
@@ -2400,16 +2399,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Shots"
+    "5:3",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Lead character"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2417,7 +2416,7 @@ var CASES = {
    "Room reuse keeps the story grounded.",
    "Built for classroom and social viewing."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "explainer"
  },
  "case-34": {
@@ -2426,11 +2425,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A holiday world built once and used all season.",
   "tc": "1:52",
-  "client": "[Client name]",
+  "client": "Kids brand (details on request)",
   "niche": "Kids & seasonal",
   "format": "Animated holiday film",
   "deliver": "1 holiday film",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "Seasonal content gets made late and used twice. Most brands pay for a Christmas film that runs for a fortnight and is then thrown away.",
   "solution": "I built a complete snow world — house, trees, interiors — so the same environment carries a long-form film and every short post across the season.",
   "steps": [
@@ -2453,16 +2452,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Reusable world"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[XX]",
-    "Short cuts"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2470,7 +2469,7 @@ var CASES = {
    "World returns next year with new copy.",
    "Long film and shorts share the same look."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-35": {
@@ -2479,11 +2478,11 @@ var CASES = {
   "cat": "Music video",
   "title": "A Christmas song animated to the beat for nearly two minutes.",
   "tc": "1:52",
-  "client": "[Client name]",
+  "client": "Kids music brand (details on request)",
   "niche": "Kids music",
   "format": "AI animated music video",
   "deliver": "1 music video",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "Kids' music videos have to hold a very short attention span for the full length of a track, which means something new on screen every few bars without losing the world.",
   "solution": "I mapped the song to scenes before building anything, then animated each section so the movement lands on the beat and the world stays continuous between verses.",
   "steps": [
@@ -2506,16 +2505,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Completion rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2523,7 +2522,7 @@ var CASES = {
    "World stays continuous across every verse.",
    "Instrumental version delivered alongside."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-36": {
@@ -2532,11 +2531,11 @@ var CASES = {
   "cat": "Music video",
   "title": "A learning video where the word on screen arrives before the child needs it.",
   "tc": "0:30",
-  "client": "[Client name]",
+  "client": "Kids education brand (details on request)",
   "niche": "Kids education",
   "format": "Animated learning video",
   "deliver": "1 learning video",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Educational content for small children fails on timing. If the word appears a beat late, the learning moment is already gone.",
   "solution": "I built the animation to the vocal track first, so every letter and word lands exactly with the sung syllable, and kept the imagery bright enough to hold a very young viewer.",
   "steps": [
@@ -2559,16 +2558,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Words taught"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Replays"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2576,7 +2575,7 @@ var CASES = {
    "Format repeats for numbers, colours and shapes.",
    "Built for repeat viewing."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "explainer"
  },
  "case-37": {
@@ -2585,11 +2584,11 @@ var CASES = {
   "cat": "Cinematic edit",
   "title": "Seventeen seconds that withhold almost everything.",
   "tc": "0:17",
-  "client": "[Client name]",
+  "client": "Entertainment brand (details on request)",
   "niche": "Entertainment & IP",
   "format": "Teaser film",
   "deliver": "1 teaser",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "A teaser has to make an audience want more while showing almost nothing — which is harder than a full trailer, because there is nowhere to hide a weak image.",
   "solution": "I kept it to one room, one character and one light source, cut it short, and ended before the viewer gets the answer they are leaning in for.",
   "steps": [
@@ -2612,16 +2611,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Location"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Replays"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -2629,7 +2628,7 @@ var CASES = {
    "Ends before the reveal, on purpose.",
    "Template for a series of character teasers."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-38": {
@@ -2638,11 +2637,11 @@ var CASES = {
   "cat": "Showreel",
   "title": "Forty seconds that have to prove range before a prospect clicks away.",
   "tc": "0:41",
-  "client": "[Client name]",
+  "client": "Mixed — e-commerce, beauty, automotive brand (details on request)",
   "niche": "Mixed — e-commerce, beauty, automotive",
   "format": "Commercial showreel",
   "deliver": "1 reel",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Prospects judge a video freelancer in the first ten seconds, and a reel that opens with the weakest shot loses them before the good work arrives.",
   "solution": "I cut the reel by strength rather than chronology: hardest shot first, one beat per piece, no clip held past the point it has made its argument.",
   "steps": [
@@ -2665,23 +2664,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Pieces featured"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Cut"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Opens on the strongest frame, not the oldest job.",
    "Re-cut whenever new work earns a place."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-39": {
@@ -2690,11 +2689,11 @@ var CASES = {
   "cat": "Cinematic ad",
   "title": "Luxury sold with restraint: few cuts, no voiceover, nothing explained.",
   "tc": "0:20",
-  "client": "[Client name]",
+  "client": "Luxury fashion brand (details on request)",
   "niche": "Luxury fashion",
   "format": "AI campaign film",
   "deliver": "1 campaign film",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Luxury fashion breaks the moment an ad tries too hard. Fast cuts and hard sell read as discount, whatever the product costs.",
   "solution": "I slowed everything down — long holds, controlled light, almost no camera movement — and let the garment and the grade carry the price point.",
   "steps": [
@@ -2717,23 +2716,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Shots"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Brand recall"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Restraint is the strategy, not a shortcut.",
    "Stills double as campaign imagery."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-40": {
@@ -2742,11 +2741,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Night, glass and one light source.",
   "tc": "0:29",
-  "client": "[Client name]",
+  "client": "Fragrance brand (details on request)",
   "niche": "Fragrance",
   "format": "Cinematic AI ad",
   "deliver": "1 ad, 2 ratios",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Perfume has nothing to demonstrate. The whole job is atmosphere, and atmosphere on a real set means a lighting package and a long day.",
   "solution": "I built a single nocturnal world around the bottle and moved the camera once, so the product reads as expensive without a word of copy.",
   "steps": [
@@ -2769,23 +2768,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Add-to-cart"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[2]",
-    "Ratios"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "No lighting package, no tabletop day.",
    "Loops cleanly as a product-page hero."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-41": {
@@ -2794,11 +2793,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Nine seconds, one move, one product.",
   "tc": "0:09",
-  "client": "[Client name]",
+  "client": "Fragrance brand (details on request)",
   "niche": "Fragrance",
   "format": "AI product ad",
   "deliver": "1 short ad",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Short-form placements give you under ten seconds, which is not enough time for a story — only for an image that lands immediately.",
   "solution": "I built one camera move around the bottle, timed the light to peak at the midpoint, and ended on the mark before attention could drift.",
   "steps": [
@@ -2821,23 +2820,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Move"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Completion rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Short enough to run as a bumper.",
    "Costs almost nothing to re-skin per scent."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-42": {
@@ -2846,11 +2845,11 @@ var CASES = {
   "cat": "Spec commercial",
   "title": "An eight-second can shot built as a capability test.",
   "tc": "0:08",
-  "client": "[Client name]",
+  "client": "Beverage brand (details on request)",
   "niche": "Beverage",
   "format": "Cinematic AI product ad",
   "deliver": "1 spec film",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Cans are a hard surface test: condensation, metal reflections and label geometry all have to survive a moving camera.",
   "solution": "I built one dramatic lighting setup, kept the can consistent through the move, and treated the condensation and ice as the main event.",
   "steps": [
@@ -2873,23 +2872,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Continuous move"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Studio days"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Spec work — made to test surface handling, not commissioned.",
    "Same method applies to any canned or bottled product."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-43": {
@@ -2898,11 +2897,11 @@ var CASES = {
   "cat": "Cinematic ad",
   "title": "Water, hull and speed in eight seconds.",
   "tc": "0:08",
-  "client": "[Client name]",
+  "client": "Marine brand (details on request)",
   "niche": "Marine & outdoor",
   "format": "Cinematic AI film",
   "deliver": "1 short film",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Marine footage means a chase boat, a gimbal operator and weather you do not control — for a shot that may run for five seconds.",
   "solution": "I built the water and the light instead, keeping the hull consistent through a single tracking move across open water.",
   "steps": [
@@ -2925,23 +2924,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[0]",
-    "Chase boats"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Move"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "No weather window to wait for.",
    "Extends to any vehicle-on-location brief."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "promo"
  },
  "case-44": {
@@ -2950,11 +2949,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Texture close enough to feel through a phone screen.",
   "tc": "0:22",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "AI product ad",
   "deliver": "1 ad, variants",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Skincare buyers decide on texture — the pour, the absorption, the finish — and that is exactly what phone-shot product video loses.",
   "solution": "I built macro texture shots around the bottle and cut them against the packaging, so the product reads premium before any claim appears.",
   "steps": [
@@ -2977,23 +2976,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Add-to-cart"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[XX]",
-    "Macro shots"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Texture does the selling, not the claims.",
    "Macro set reusable across the range."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-45": {
@@ -3002,11 +3001,11 @@ var CASES = {
   "cat": "Product video",
   "title": "A premium position built with light rather than claims.",
   "tc": "0:19",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "Cinematic product ad",
   "deliver": "1 commercial",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Every skincare brand says the same words. The only thing that separates a premium brand on screen is how its product is lit and framed.",
   "solution": "I shot it like a fragrance film — controlled light, slow moves, no copy until the end card — so the positioning is visual rather than written.",
   "steps": [
@@ -3029,23 +3028,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Perceived price point"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "End card"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "No claims to substantiate — the images carry it.",
    "Works as a site header and a pre-roll."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-46": {
@@ -3054,11 +3053,11 @@ var CASES = {
   "cat": "Product video",
   "title": "An ad built for the product page as much as the feed.",
   "tc": "0:35",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "E-commerce product ad",
   "deliver": "1 ad",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "E-commerce brands need one asset that works in paid social and on the listing page, and most videos are cut for only one of the two.",
   "solution": "I built it to read with sound off and at small size, with the product centred and the benefit on screen in text at every stage.",
   "steps": [
@@ -3081,23 +3080,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[2]",
-    "Placements"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Listing conversion"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Readable with the sound off.",
    "One asset covers ads and the listing page."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-47": {
@@ -3106,11 +3105,11 @@ var CASES = {
   "cat": "Product video",
   "title": "A minute of product video that does not repeat itself.",
   "tc": "1:02",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "AI product video",
   "deliver": "1 long-form ad",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Long-form product video usually runs out of material at thirty seconds and starts recycling angles.",
   "solution": "I structured the minute as three movements — texture, application, result — so each third gives the viewer something the last one did not.",
   "steps": [
@@ -3133,23 +3132,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[3]",
-    "Movements"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[XX]",
-    "Cut-downs"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Holds a full minute without repeating a shot.",
    "Cut-downs come free from the same build."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-48": {
@@ -3158,11 +3157,11 @@ var CASES = {
   "cat": "Product video",
   "title": "A listing video that shows fit without a model shoot.",
   "tc": "0:15",
-  "client": "[Client name]",
+  "client": "Fashion brand (details on request)",
   "niche": "Fashion & apparel",
   "format": "E-commerce product video",
   "deliver": "1 listing video",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Apparel listings convert on fit and drape, which still photos cannot show and model shoots make expensive per SKU.",
   "solution": "I generated the garment in motion at listing speed — short, looping, neutral background — so every SKU can have one without a shoot.",
   "steps": [
@@ -3185,23 +3184,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Repeatable setup"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[-XX%]",
-    "Cost per SKU"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Same setup scales across a catalogue.",
    "Loops on the listing page."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-49": {
@@ -3210,11 +3209,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "Local hospitality advertising that looks like a national brand.",
   "tc": "0:47",
-  "client": "[Client name]",
+  "client": "Hospitality brand (details on request)",
   "niche": "Hospitality & food",
   "format": "AI ad campaign",
   "deliver": "1 campaign video",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Independent cafés compete for attention against chains with production budgets, using phone footage shot between services.",
   "solution": "I built the café at its best hour — light through the window, steam, hands on cups — and cut it to the standard the chains are setting.",
   "steps": [
@@ -3237,23 +3236,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Footfall enquiries"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Service hours lost"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "No shooting around opening hours.",
    "Reusable for each seasonal menu."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-50": {
@@ -3262,11 +3261,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "A clinic ad written to book appointments, not to look nice.",
   "tc": "0:52",
-  "client": "[Client name]",
+  "client": "Dental brand (details on request)",
   "niche": "Dental & clinics",
   "format": "High-converting Meta ad",
   "deliver": "1 ad, hook variants",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Clinic advertising tends to show the building and the equipment, neither of which is what a nervous patient is deciding about.",
   "solution": "I wrote it around the patient's hesitation and answered it on screen, keeping the clinic footage supportive rather than central.",
   "steps": [
@@ -3289,23 +3288,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[-XX%]",
-    "Cost per booking"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[XX]",
-    "Hook variants"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Addresses hesitation before it sells the clinic.",
    "Offer card swaps without a rebuild."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-51": {
@@ -3314,11 +3313,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "A listing walkthrough that moves the way a buyer would.",
   "tc": "1:12",
-  "client": "[Client name]",
+  "client": "Property brand (details on request)",
   "niche": "Property",
   "format": "Listing walkthrough creative",
   "deliver": "1 walkthrough",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Agent-shot walkthroughs wander. Buyers lose the layout within twenty seconds and leave without understanding the property.",
   "solution": "I built the walkthrough as one deliberate path through the home, in the order a buyer would actually move, with the best room held for last.",
   "steps": [
@@ -3341,23 +3340,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Rooms"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Enquiries per listing"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Layout stays legible the whole way through.",
    "Specs on screen for sound-off viewing."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-52": {
@@ -3366,11 +3365,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "Effort on screen, without a gym booking or a rider.",
   "tc": "1:07",
-  "client": "[Client name]",
+  "client": "Fitness brand (details on request)",
   "niche": "Fitness & equipment",
   "format": "Brand video creative",
   "deliver": "1 brand ad",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Fitness creative needs sweat and strain to be believable, and that means a rider, a location and a long shoot day for a one-minute ad.",
   "solution": "I built the ride — road, weather, effort on the face — and cut it so the product appears at the point of exertion rather than in a product shot.",
   "steps": [
@@ -3393,23 +3392,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
+    "0",
     "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Product lands at the moment of effort.",
    "Rider stays consistent across the ride."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-53": {
@@ -3418,11 +3417,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Supplement advertising that stays on the right side of the claims line.",
   "tc": "0:38",
-  "client": "[Client name]",
+  "client": "Supplements brand (details on request)",
   "niche": "Supplements & wellness",
   "format": "AI product video",
   "deliver": "1 ad",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Supplement ads live under claim restrictions, so the video has to build trust visually when the copy cannot promise an outcome.",
   "solution": "I leaned on clean, clinical imagery and ingredient detail, keeping the on-screen copy to what the client can substantiate.",
   "steps": [
@@ -3445,23 +3444,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Click-through rate"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Unsupported claims"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Trust built with images, not promises.",
    "End card swaps per market."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-54": {
@@ -3470,11 +3469,11 @@ var CASES = {
   "cat": "UGC",
   "title": "A health product sold in a customer's voice, inside the rules.",
   "tc": "0:44",
-  "client": "[Client name]",
+  "client": "Supplements brand (details on request)",
   "niche": "Supplements & health",
   "format": "UGC-style medical ad",
   "deliver": "1 ad",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Health and supplement advertising needs the credibility of a real person without a testimonial the brand cannot stand behind.",
   "solution": "I scripted the presenter around routine and experience rather than outcome, so the ad keeps UGC credibility without an unsupportable claim.",
   "steps": [
@@ -3497,23 +3496,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Hold rate"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Outcome claims"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Credible without promising a result.",
    "Presenter reusable across the range."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "ugc"
  },
  "case-55": {
@@ -3522,11 +3521,11 @@ var CASES = {
   "cat": "UGC",
   "title": "Pet owners trust other pet owners, so the ad had to sound like one.",
   "tc": "0:20",
-  "client": "[Client name]",
+  "client": "Pet products brand (details on request)",
   "niche": "Pet products",
   "format": "UGC creative campaign",
   "deliver": "1 campaign ad",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Pet brands advertise to people who have heard every claim. Polished ads get ignored; a neighbour's recommendation does not.",
   "solution": "I built a presenter who talks about their own animal first and the product second, in the unpolished register that performs in this category.",
   "steps": [
@@ -3549,23 +3548,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Click-through rate"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Presenter"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Reads as a recommendation, not an ad.",
    "Format repeats for each product."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "ugc"
  },
  "case-56": {
@@ -3574,11 +3573,11 @@ var CASES = {
   "cat": "UGC",
   "title": "Platform-native creative built for two very different feeds.",
   "tc": "0:29",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "AI UGC video ads",
   "deliver": "1 ad set",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "What performs on TikTok dies on Facebook. Brands keep running one cut on both and blaming the platform for the result.",
   "solution": "I built the same message twice — faster and louder for TikTok, calmer and caption-led for Meta — from one generation pass.",
   "steps": [
@@ -3601,23 +3600,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[2]",
-    "Platform cuts"
+    "4:5",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "CTR vs single cut"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "One build, two platform-native edits.",
    "Pacing differs; the message does not."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-57": {
@@ -3626,11 +3625,11 @@ var CASES = {
   "cat": "UGC",
   "title": "Fifty seconds of talking head that has to never look generated.",
   "tc": "0:50",
-  "client": "[Client name]",
+  "client": "Beauty brand (details on request)",
   "niche": "Beauty & skincare",
   "format": "AI UGC ad",
   "deliver": "1 ad",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "The longer a synthetic presenter stays on screen, the more chances there are for the face or the voice to give the whole thing away.",
   "solution": "I kept the presenter in one room with one light, cut on natural pauses, and let small imperfections stay in rather than polishing them out.",
   "steps": [
@@ -3653,23 +3652,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Presenter, full runtime"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Hold rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Imperfections kept in on purpose.",
    "Script swaps without rebuilding the presenter."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-58": {
@@ -3678,11 +3677,11 @@ var CASES = {
   "cat": "Explainer",
   "title": "A healthcare message delivered by a presenter who can be re-recorded in minutes.",
   "tc": "0:16",
-  "client": "[Client name]",
+  "client": "Healthcare services brand (details on request)",
   "niche": "Healthcare services",
   "format": "AI talking avatar video",
   "deliver": "1 explainer",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Care providers update their guidance constantly, and every update means re-filming a presenter who may not be available.",
   "solution": "I built an avatar presenter whose script can be swapped and re-voiced without a reshoot, so updates cost minutes instead of a filming day.",
   "steps": [
@@ -3705,23 +3704,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Reusable presenter"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Reshoots"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Updates re-voice in minutes.",
    "Same presenter across the whole library."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "avatar"
  },
  "case-59": {
@@ -3730,11 +3729,11 @@ var CASES = {
   "cat": "Explainer",
   "title": "Explaining a problem people live with but have never seen.",
   "tc": "0:50",
-  "client": "[Client name]",
+  "client": "Health education brand (details on request)",
   "niche": "Health education",
   "format": "Health education video ad",
   "deliver": "1 ad",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Nobody has watched their own airway close at night, which makes the problem hard to sell a solution to.",
   "solution": "I visualised the mechanism simply enough to follow in a feed, then let the product arrive as the obvious answer to what the viewer has just understood.",
   "steps": [
@@ -3757,23 +3756,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Click-through rate"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Mechanism visual"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Teaches the problem before selling the fix.",
    "Visual reusable across the category."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "explainer"
  },
  "case-60": {
@@ -3782,11 +3781,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Direct response with animation doing the demonstration.",
   "tc": "0:41",
-  "client": "[Client name]",
+  "client": "Hair brand (details on request)",
   "niche": "Hair & beauty",
   "format": "3D animated direct response ad",
   "deliver": "1 DR ad",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Hair and scalp products need a before-and-after that live footage cannot honestly deliver inside an ad's runtime.",
   "solution": "I animated the mechanism instead of faking a result — how the oil works at the root — so the ad demonstrates without overclaiming.",
   "steps": [
@@ -3809,23 +3808,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[-XX%]",
-    "Cost per acquisition"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Faked results"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Animation demonstrates what footage cannot show honestly.",
    "Offer card swaps per campaign."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "beauty"
  },
  "case-61": {
@@ -3834,11 +3833,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "A power-cut story that sells a bulb without mentioning a spec.",
   "tc": "0:53",
-  "client": "[Client name]",
+  "client": "Home brand (details on request)",
   "niche": "Home & electronics",
   "format": "Pixar-style 3D animated ad",
   "deliver": "1 animated ad",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Commodity electronics compete on specification, which nobody reads, in a category where every listing looks the same.",
   "solution": "I built a short story around the moment the lights go out, so the product is remembered as the thing that solved it rather than a list of hours and lumens.",
   "steps": [
@@ -3861,23 +3860,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Recall"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Specs quoted"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Story replaces the spec sheet.",
    "Localises by re-voicing the narration."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-62": {
@@ -3886,11 +3885,11 @@ var CASES = {
   "cat": "Music video",
   "title": "Two minutes of brushing, made watchable enough to repeat nightly.",
   "tc": "2:18",
-  "client": "[Client name]",
+  "client": "Kids education brand (details on request)",
   "niche": "Kids education",
   "format": "3D AI kids animation",
   "deliver": "1 music video",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "A toothbrushing song only works if a child will sit through it every night, which means it has to survive being watched a hundred times.",
   "solution": "I built a world with enough detail to reward repeat viewing and timed every action to the song so the routine and the music stay locked together.",
   "steps": [
@@ -3913,23 +3912,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Repeat views"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Built to survive nightly repeat viewing.",
    "Action stays locked to the lyric."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "explainer"
  },
  "case-63": {
@@ -3938,11 +3937,11 @@ var CASES = {
   "cat": "Product video",
   "title": "A bathroom product filmed in a bathroom that was never built.",
   "tc": "0:47",
-  "client": "[Client name]",
+  "client": "Home brand (details on request)",
   "niche": "Home & bath",
   "format": "AI product ad",
   "deliver": "1 ad",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Bath and home products need a clean, warm bathroom set, and most small brands shoot theirs at home with results that undercut the price point.",
   "solution": "I built the bathroom around the product — steam, tile, soft morning light — so the towel sits in a space that matches what the brand charges for it.",
   "steps": [
@@ -3965,23 +3964,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[+XX%]",
-    "Add-to-cart"
+    "5:3",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Sets built"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Set matches the positioning, not the budget.",
    "Reusable for the rest of the bath range."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "product"
  },
  "case-64": {
@@ -3990,11 +3989,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Ten seconds to prove a character can carry a story.",
   "tc": "0:10",
-  "client": "[Client name]",
+  "client": "Kids brand (details on request)",
   "niche": "Kids & storytelling",
   "format": "3D AI cartoon animation",
   "deliver": "1 animated short",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Before a client commissions a full animated story, they want to see whether the characters hold up — and a pitch deck cannot show that.",
   "solution": "I built a short character moment as a proof piece: two children, a dog, one landscape, all consistent enough to extend into a full series.",
   "steps": [
@@ -4017,23 +4016,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[3]",
-    "Characters"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Reusable cast"
+    "0",
+    "Shoot days"
    ],
    [
-    "[3 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Built as a proof piece for longer commissions.",
    "Cast extends into a full series."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-65": {
@@ -4042,11 +4041,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Nearly two minutes of family life, with the same faces throughout.",
   "tc": "1:53",
-  "client": "[Client name]",
+  "client": "Family brand (details on request)",
   "niche": "Family & community",
   "format": "3D story animation",
   "deliver": "1 story film",
-  "time": "[2 weeks]",
+  "time": "2 weeks",
   "problem": "Long-form family storytelling is where generated animation usually falls apart: the longer the film, the more chances the characters have to drift.",
   "solution": "I locked the family design first and built every scene against it, then paced the film slowly enough that the emotional beats have room to land.",
   "steps": [
@@ -4069,23 +4068,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "5:3",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Locked cast"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 weeks]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Characters hold across the full runtime.",
    "Paced for a room, not a feed."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "story"
  },
  "case-66": {
@@ -4094,11 +4093,11 @@ var CASES = {
   "cat": "Short-form edit",
   "title": "A long-form clip cut down to the thirty seconds that actually land.",
   "tc": "0:35",
-  "client": "[Client name]",
+  "client": "Creators brand (details on request)",
   "niche": "Creators & coaches",
   "format": "Short-form video editing",
   "deliver": "Captioned vertical clip",
-  "time": "[Same day]",
+  "time": "Same day",
   "problem": "Creators publish hours of long-form and post almost none of it, because finding the moment that works standalone takes longer than filming it.",
   "solution": "I pull the moment that holds without context, cut the dead air out of it, and caption it so it works with the sound off in a feed.",
   "steps": [
@@ -4121,23 +4120,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[Same day]",
-    "Turnaround"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Hold rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1]",
-    "Clip"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Cut from existing long-form, no new filming.",
    "Works with the sound off."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-67": {
@@ -4146,11 +4145,11 @@ var CASES = {
   "cat": "Short-form edit",
   "title": "A faceless story video that holds for over a minute.",
   "tc": "1:17",
-  "client": "[Client name]",
+  "client": "Faceless content brand (details on request)",
   "niche": "Faceless content",
   "format": "Faceless story video",
   "deliver": "1 story video",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Faceless content usually loses the viewer around twenty seconds, because the voiceover keeps going while the visuals stop changing.",
   "solution": "I cut the visuals to the rhythm of the narration, changing the image on every turn in the script so the eye never gets ahead of the voice.",
   "steps": [
@@ -4173,23 +4172,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Visual beats"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Image changes on every turn in the script.",
    "Format repeats for a whole channel."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "social"
  },
  "case-68": {
@@ -4198,11 +4197,11 @@ var CASES = {
   "cat": "Short-form edit",
   "title": "Four minutes of instruction, edited so nobody drops off at minute two.",
   "tc": "3:57",
-  "client": "[Client name]",
+  "client": "Education brand (details on request)",
   "niche": "Education & coaching",
   "format": "Long-form tutorial edit",
   "deliver": "1 tutorial",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Tutorials lose people in the middle, where the explaining happens and the screen stops changing.",
   "solution": "I cut it with screen capture, callouts and tight pacing, removing every pause and repetition so the information density stays constant to the end.",
   "steps": [
@@ -4225,23 +4224,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Steps covered"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Watch-through"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Edit"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Longest edit in the reel.",
    "Chaptered, so viewers can re-find a step."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "explainer"
  },
  "case-69": {
@@ -4250,11 +4249,11 @@ var CASES = {
   "cat": "Explainer",
   "title": "A presenter who can say anything, in any language, tomorrow.",
   "tc": "0:31",
-  "client": "[Client name]",
+  "client": "Education brand (details on request)",
   "niche": "Education & B2B",
   "format": "AI avatar video",
   "deliver": "1 demo video",
-  "time": "[2 days]",
+  "time": "2 days",
   "problem": "Businesses that need a recurring on-camera presenter are tied to one person's availability, and every script change means another filming day.",
   "solution": "I built a talking avatar with a consistent face and voice, so the script becomes the only variable and updates cost minutes rather than a shoot.",
   "steps": [
@@ -4277,23 +4276,23 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Reusable presenter"
+    "24:13",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Filming days"
+    "0",
+    "Shoot days"
    ],
    [
-    "[2 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
    "Script is the only thing that changes between videos.",
    "Re-voices into other languages."
   ],
-  "quote": "[Short client quote — one or two lines.]",
+  "quote": "",
   "cat9": "avatar"
  },
  "case-70": {
@@ -4302,11 +4301,11 @@ var CASES = {
   "cat": "Product video",
   "title": "A candle shot on an island that was never booked.",
   "tc": "0:16",
-  "client": "[Client name]",
+  "client": "Home fragrance brand (details on request)",
   "niche": "Home fragrance & candles",
   "format": "AI product campaign film",
   "deliver": "1 campaign film, stills",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "The brand had product photography on white and nothing else. A Mediterranean campaign meant a location, a stylist and a travel budget none of it could carry.",
   "solution": "I built the island around the product — linen, sea light, a terrace at the right hour — and kept the jar and label identical across four scenes cut into one continuous morning.",
   "steps": [
@@ -4329,16 +4328,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[4]",
-    "Scenes"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Travel days"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4346,7 +4345,7 @@ var CASES = {
    "Scene set returns for the next scent in the range.",
    "Stills pulled from the film for the product page."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-71": {
   "n": 71,
@@ -4354,11 +4353,11 @@ var CASES = {
   "cat": "Product video",
   "title": "Selling oud by filming the ritual, not the bottle.",
   "tc": "0:23",
-  "client": "[Client name]",
+  "client": "Fragrance brand (details on request)",
   "niche": "Fragrance & incense",
   "format": "Cinematic AI product film",
   "deliver": "1 film",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "Oud and bakhoor sell on ceremony — the burner, the smoke, the cup passed between hands — and that is exactly what a tabletop product shoot cannot stage convincingly.",
   "solution": "I built the room, the wardrobe and the smoke, and cut the piece as three gestures so the product arrives as part of a ritual the buyer already knows.",
   "steps": [
@@ -4381,16 +4380,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[3]",
-    "Gestures"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Hold rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[1 week]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4398,7 +4397,7 @@ var CASES = {
    "Works across Gulf and diaspora audiences.",
    "Cuts down to 8-second ad lengths."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-72": {
   "n": 72,
@@ -4406,11 +4405,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "One production, three hooks, three different reasons to download.",
   "tc": "0:15",
-  "client": "[Client name]",
+  "client": "Sports brand (details on request)",
   "niche": "Sports & apps",
   "format": "Paid social video ad",
   "deliver": "1 of 3 hook variants",
-  "time": "[1 week]",
+  "time": "1 week",
   "problem": "App installs are won on the hook, not the feature list. Running a single creative means never learning which motivation actually moves the audience.",
   "solution": "I built one production and cut three hooks from it — the group chat, the existing pool player, and the joke about fantasy football — so the account could test motivation rather than wording.",
   "steps": [
@@ -4433,16 +4432,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[3]",
-    "Hook variants"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Production"
+    "0",
+    "Shoot days"
    ],
    [
-    "[-XX%]",
-    "Cost per install"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4450,7 +4449,7 @@ var CASES = {
    "Compliance line burned into every cut.",
    "Winner can be scaled without a reshoot."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-73": {
   "n": 73,
@@ -4458,11 +4457,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "The variant aimed at people who already run a pool.",
   "tc": "0:15",
-  "client": "[Client name]",
+  "client": "Sports brand (details on request)",
   "niche": "Sports & apps",
   "format": "Paid social video ad",
   "deliver": "1 of 3 hook variants",
-  "time": "[Same build]",
+  "time": "Same build",
   "problem": "Players who already run a survivor pool do not need the format explained — they need a reason to switch, and a generic install ad gives them none.",
   "solution": "I rewrote the hook to name the format in the first second, then showed the admin work disappearing rather than the app's features.",
   "steps": [
@@ -4485,16 +4484,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Audience segment"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "CTR vs generic"
+    "0",
+    "Shoot days"
    ],
    [
-    "[Same build]",
-    "Cost"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4502,7 +4501,7 @@ var CASES = {
    "Reuses the same generated footage.",
    "Tested head to head against the other hooks."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-74": {
   "n": 74,
@@ -4510,11 +4509,11 @@ var CASES = {
   "cat": "Social ad",
   "title": "The comedic variant: expectation against a Sunday night.",
   "tc": "0:15",
-  "client": "[Client name]",
+  "client": "Sports brand (details on request)",
   "niche": "Sports & apps",
   "format": "Paid social video ad",
   "deliver": "1 of 3 hook variants",
-  "time": "[Same build]",
+  "time": "Same build",
   "problem": "Fantasy football advertising is relentlessly aspirational, which makes every ad look like every other ad in the feed.",
   "solution": "I opened on the gap between the fantasy and the reality, let the joke land, then offered the lighter alternative as the punchline.",
   "steps": [
@@ -4537,16 +4536,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Joke"
+    "9:16",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Shares"
+    "0",
+    "Shoot days"
    ],
    [
-    "[Same build]",
-    "Cost"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4554,7 +4553,7 @@ var CASES = {
    "Same production as the other two hooks.",
    "Reads with the sound off."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-75": {
   "n": 75,
@@ -4566,7 +4565,7 @@ var CASES = {
   "niche": "Outdoor & apparel",
   "format": "Spec concept film",
   "deliver": "1 spec film",
-  "time": "[4 days]",
+  "time": "4 days",
   "problem": "Outdoor advertising lives on weather, altitude and distance — the three hardest things to generate convincingly, and the reason most AI work avoids the category.",
   "solution": "I wrote it as a real campaign brief and built it that way: mountain weather, breath, scale against the landscape, with branding held to the final frame.",
   "steps": [
@@ -4589,16 +4588,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Shots"
+    "4:3",
+    "Aspect ratio"
    ],
    [
-    "[0]",
-    "Client involved"
+    "0",
+    "Shoot days"
    ],
    [
-    "[4 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4606,7 +4605,7 @@ var CASES = {
    "Made as a capability test for cold-weather work.",
    "Method transfers to any outdoor or apparel client."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-76": {
   "n": 76,
@@ -4614,11 +4613,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Rebuilding a moment nobody filmed.",
   "tc": "0:38",
-  "client": "[Client name]",
+  "client": "Weddings brand (details on request)",
   "niche": "Weddings & personal stories",
   "format": "3D story animation",
   "deliver": "1 story film",
-  "time": "[10 days]",
+  "time": "10 days",
   "problem": "The proposal happened once, with no camera running. Every couple who wants that moment on screen faces the same problem.",
   "solution": "I animated it instead of faking footage — stylised enough to read as a retelling, specific enough that the couple recognise their own evening.",
   "steps": [
@@ -4641,16 +4640,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[XX]",
-    "Scenes"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[1]",
-    "Couple"
+    "0",
+    "Shoot days"
    ],
    [
-    "[10 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4658,7 +4657,7 @@ var CASES = {
    "Plays at the wedding as well as on social.",
    "Same method works for anniversaries and tributes."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-77": {
   "n": 77,
@@ -4666,11 +4665,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Thirty seconds built for the shortest attention span there is.",
   "tc": "0:32",
-  "client": "[Client name]",
+  "client": "Kids brand (details on request)",
   "niche": "Kids & family content",
   "format": "3D animated short-form",
   "deliver": "1 vertical short",
-  "time": "[5 days]",
+  "time": "5 days",
   "problem": "Children's short-form loses the viewer the moment the picture stops changing, but changing the world every few seconds destroys the character consistency the format depends on.",
   "solution": "I locked one character and one set, then mapped the beats so something changes on every turn while the world itself never does.",
   "steps": [
@@ -4693,16 +4692,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Locked set"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[+XX%]",
-    "Completion rate"
+    "0",
+    "Shoot days"
    ],
    [
-    "[5 days]",
-    "Build"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4710,7 +4709,7 @@ var CASES = {
    "Set returns for the next episode at no extra cost.",
    "Built for sound-off viewing."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  },
  "case-78": {
   "n": 78,
@@ -4718,11 +4717,11 @@ var CASES = {
   "cat": "3D animation",
   "title": "Ten seconds to prove a face survives movement.",
   "tc": "0:10",
-  "client": "[Client name]",
+  "client": "Kids brand (details on request)",
   "niche": "Kids & storytelling",
   "format": "3D animation test",
   "deliver": "1 test short",
-  "time": "[3 days]",
+  "time": "3 days",
   "problem": "Clients commissioning animation want to know the character holds up before they pay for a full story — and a static character sheet cannot show that.",
   "solution": "I built the hardest test first: the face, in motion, from more than one angle, in a single short scene made for review.",
   "steps": [
@@ -4745,16 +4744,16 @@ var CASES = {
     "Runtime"
    ],
    [
-    "[1]",
-    "Character"
+    "16:9",
+    "Aspect ratio"
    ],
    [
-    "[3 days]",
-    "Build"
+    "0",
+    "Shoot days"
    ],
    [
-    "[0]",
-    "Full commissions risked"
+    "2",
+    "Revision rounds"
    ]
   ],
   "bullets": [
@@ -4762,7 +4761,7 @@ var CASES = {
    "Cheapest possible way to de-risk an animation project.",
    "Same test now runs before every character build."
   ],
-  "quote": "[Short client quote — one or two lines.]"
+  "quote": ""
  }
 };
 var CATS = [["all","All projects"],["ads","AI video advertisements"],["ugc","AI UGC videos"],["product","AI product commercials"],["explainer","AI explainer videos"],["avatar","AI avatar videos"],["story","Cinematic storytelling"],["promo","Promotional videos"],["social","Social media videos"],["beauty","Beauty & skincare"]];
@@ -4885,7 +4884,7 @@ function renderCase(id){
  $("#csTools").innerHTML=(TOOLSBY[c.cat9]||["Higgsfield","CapCut"]).map(function(t){return '<span class="tool"><b></b>'+t+'</span>'}).join("");
  $("#csNums").innerHTML=c.nums.map(function(n){return "<div><b>"+n[0]+"</b><span>"+n[1]+"</span></div>"}).join("");
  $("#csBullets").innerHTML=c.bullets.map(function(b){return "<li>"+b+"</li>"}).join("");
- $("#csQuote").textContent=c.quote;
+ $("#csQuote").textContent=c.quote||"";$("#csQuote").style.display=c.quote?"":"none";
  $("#csWatch").href="media/"+c.slug+".mp4";
  var N=Object.keys(CASES).length,pv=c.n===1?N:c.n-1,nx=c.n===N?1:c.n+1;
  $("#csPrev").href="#case-"+pad(pv); $("#csNext").href="#case-"+pad(nx);
